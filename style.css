@@ -1,0 +1,119 @@
+body {
+    background-color: rgb(60, 60, 82);
+}
+h1 {
+    color: white;
+    display: flex;
+    justify-content: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: underline;
+    text-underline-offset: 20%;
+    text-decoration-color: rgb(120, 160, 130); 
+}
+.container-wrapper{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.container{
+    background-color: rgb(24, 24, 24);
+    padding: 24px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.container-inputs{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.input-wrapper{
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: rgb(49, 49, 49);
+    border-radius: 16px;
+}
+.input-wrapper i{
+    color: white;
+    font-size: 20px;
+}
+.input-wrapper input{
+    background-color: transparent;
+    border: none;
+    color: white;
+    font-size: 20px;
+    text-align: center;
+}
+.input-wrapper input:focus-visible{
+    outline: none;
+}
+.texto-sobre-input{
+    color: white;
+    display: flex;
+    justify-content:left;
+}
+.container-botao{
+    display: flex;
+    justify-content: center;
+}
+.botao-calcular{
+    color: white;
+    background-color: rgb(86, 160, 86);
+    width: 100%;
+    padding: 10px;
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.valor-imc{
+    font-size: 40px;
+    color: rgb(86, 160, 86);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.descricao-valor-imc{
+    font-size: small;
+    text-align: center;
+}
+.resultado-imc{
+    display: grid;
+    flex-direction: column;
+    gap: 5px;
+    color: white;
+}
+.resultado-imc-wrap{
+    display: flex;
+    gap: 30px;
+    border-top: 1px solid gray;
+    border-bottom:  1px solid gray;
+    align-items: center;
+    padding: 25px;
+}
+.conatainer-resultado{
+    display: grid;
+    flex-direction: column;
+    gap: 20px;
+}
+.link-estudos-imc{
+    color: rgb(86, 160, 86);
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+.link-estudos-imc i{
+    color: rgb(86, 160, 86);
+}
+.link-estudos-imc a{
+    color: rgb(86, 160, 86);
+}
+.classificacao-imc{
+    display: flex;
+    color: white;
+    font-size: 13px;
+    align-items: center;
+    justify-content: right;
+}
